@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PT. MEGA Engineering Consultant — End-to-end engineering and construction services in Indonesia (Batam & Bintan). Fabrication, installation, project management, plant safety, audits, and turnarounds." />
+  <title>Contact - PT. MEGA Engineering Consultant</title>
+
+  <link rel="icon" type="image/x-icon" href="MEC_logo_favicon.ico" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Inline enhancements copied from index variants -->
+  <style>
+    .site-header .container {{ max-width: 1440px; }}
+    .nav.container {{ display: flex; align-items: center; justify-content: space-between; }}
+    .nav-list {{ display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }}
+    .nav-link {{ text-decoration: none; font-weight: 500; }}
+    .brand {{ display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; }}
+    .brand-text {{ font-weight: 700; color: inherit; }}
+    .hero {{ padding: 4rem 0; }}
+    .container {{ margin: 0 auto; padding: 0 1rem; }}
+    .section-header h1 {{ font-size: 2rem; margin: 0 0 .5rem; }}
+    .section-header p {{ margin: 0; color: #555; }}
+    .site-footer .container {{ padding: 2rem 1rem; }}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <nav class="nav container" role="navigation" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="PT. MEGA Engineering Consultant home">
+        <img src="MEC_logo_yellow.png" 
+             alt="MEC logo - PT. MEGA Engineering Consultant" 
+             width="48" height="48" 
+             loading="eager" 
+             decoding="async" />
+        <span class="brand-text">PT. MEGA Engineering Consultant</span>
+      </a>
+      <ul id="nav-menu" class="nav-list">
+        <li><a class="nav-link " href="index.html">Home</a></li>
+        <li><a class="nav-link " href="about.html">About</a></li>
+        <li><a class="nav-link " href="services.html">Services</a></li>
+        <li><a class="nav-link " href="projects.html">Projects</a></li>
+        
+        
+        <li><a class="nav-link btn btn-primary active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container section-header">
+        <h1>Contact Us</h1>
+        <p>Talk to our engineering team about scope, budget, and schedule.</p>
+      </div>
+    </section>
+  </main>
+
+      <h2>Leadership</h2>
+    <h3>Chief Executive Officer / Founder — Mr. Darmin Simatupang</h3>
+    <p>Experience: 30+ years across industrial engineering and large-scale construction in [regions/countries].</p>
+
+    <h3>Chief Human Resources Officer — [CHRO Ms. Netty Megawaty ]</h3>
+    <p>Experience: [5–10]+ years in HR/Teaching role for engineering and construction.</p>
+
+    </h2>
+    <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="MEC_logo_yellow.png" alt="MEC logo" width="80" height="80" loading="lazy" />
+        <p>PT. MEGA Engineering Consultant</p>
+        <small>&copy; 2025 All rights reserved.</small>
+      </div>
+
+      
+
+      
+
+      <address class="footer-contact">
+        <h4>Contact</h4>
+        <p>Batam &amp; Bintan, Indonesia</p>
+        <p><a href="mailto:nettymegawaty8@gmail.com">nettymegawaty8@gmail.com</a></p>
+        <p><a href="tel:+62">+62 85221310100 (WHATSAPP)-COO </a></p>
+        <p><a href="tel:+62">+62 81364758407 (DIRECT) -CEO  </a></p>
+      </address>
+    </div>
+  </footer>
+
+
+  <script>
+    const current = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.nav-link').forEach(a => {
+      const href = a.getAttribute('href');
+      if (href && href === current) a.classList.add('active');
+    });
+  </script>
+</body>
+</html>

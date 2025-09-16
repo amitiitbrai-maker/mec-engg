@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PT. MEGA Engineering Consultant — End-to-end engineering and construction services in Indonesia (Batam & Bintan). Fabrication, installation, project management, plant safety, audits, and turnarounds." />
+  <title>PT. MEGA Engineering Consultant</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="MEC_logo_favicon.ico" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .site-header .container {
+      max-width: 1440px; /* Increased by 20% */
+    }
+  </style>
+
+
+  <style>
+    .nav.container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-list {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-link {
+      text-decoration: none;
+      font-weight: 500;
+    }
+  </style>
+
+
+  <style>
+    .hero {
+      background: url("chemical reactor.jpg") no-repeat center center;
+      background-size: cover;
+      position: relative;
+      color: white;
+      padding: 6rem 0;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4); /* dark overlay for readability */
+    }
+    .hero .container {
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+
+
+  <style>
+    .hero-copy {
+      background: rgba(255, 165, 0, 0.2); /* Orange at 20% opacity (80% transparent) */
+      color: #000; /* black text for readability */
+      padding: 2rem;
+      border-radius: 12px;
+      max-width: 600px;
+    }
+  </style>
+
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav container" role="navigation" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="PT. MEGA Engineering Consultant home">
+        <img src="MEC_logo_yellow.png" 
+             alt="MEC logo - PT. MEGA Engineering Consultant" 
+             width="48" height="48" 
+             loading="eager" 
+             decoding="async" />
+        <span class="brand-text">PT. MEGA Engineering Consultant</span>
+      </a>
+
+      <ul id="nav-menu" class="nav-list">
+        <li><a class="nav-link active" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link" href="projects.html">Projects</a></li>
+        <li><a class="nav-link btn btn-primary" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Engineering excellence. <span class="accent">End‑to‑end delivery.</span></h1>
+          <p class="lead">
+            We provide complete Process Design, Project Engineering, and Process Optimization Consulting services—
+            from fabrication and installation to plant safety, audits, and turnarounds.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="contact.html">Contact Us</a>
+            <a class="btn btn-ghost" href="services.html">Our Services</a>
+          </div>
+          <ul class="trust-bullets" aria-label="Industries we serve">
+            <li>Pharmaceutical</li>
+            <li>Food & Beverage</li>
+            <li>Specialty and bulk chemicals</li>
+            <li>Electronics</li>
+            <li>Oil and Gas (Onshore/Offshore)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-services">
+      <div class="container">
+        <header class="section-header">
+          <h2>What we do</h2>
+          <p>Comprehensive capabilities for reliable project outcomes.</p>
+        </header>
+
+        <div class="cards grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🏗️</div>
+            <h3>Fabrication &amp; Installation</h3>
+            <p>Precision fabrication, equipment setting, piping, and commissioning by seasoned teams.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🧭</div>
+            <h3>Project Management</h3>
+            <p>End‑to‑end planning, scheduling, vendor coordination, and quality control.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🛡️</div>
+            <h3>Plant Safety</h3>
+            <p>HAZOP support, safety audits, procedures, and training to meet regulatory standards.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">⚙️</div>
+            <h3>Process &amp; Energy Audits</h3>
+            <p>Data‑driven assessments to reduce energy use, improve throughput, and cut costs.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🔄</div>
+            <h3>Turnaround</h3>
+            <p>Carefully orchestrated shutdowns and restarts to minimize downtime.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">📍</div>
+            <h3>Indonesia Coverage</h3>
+            <p>Strong presence in Batam &amp; Bintan, serving clients across Indonesia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-about">
+      <div class="container about-grid">
+        <div>
+          <h2>About MEGA Engineering</h2>
+          <p>We’re a growing organization providing end‑to‑end engineering and construction services with a focus on quality, safety, and schedule certainty.</p>
+          <ul class="checklist">
+            <li>Multi‑disciplinary engineering expertise</li>
+            <li>Proven on‑site execution</li>
+            <li>Safety‑first culture</li>
+            <li>Transparent communication</li>
+          </ul>
+          <a class="btn btn-ghost" href="about.html">Learn more</a>
+        </div>
+        <div class="about-card">
+          
+
+    <!-- CTA Banner -->
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2>Ready to start your project?</h2>
+        <p>Talk to our engineering team about scope, budget, and schedule.</p>
+        <a class="btn btn-primary" href="contact.html">Contact Us</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="MEC_logo_yellow.png" alt="MEC logo" width="80" height="80" loading="lazy" />
+        <p>PT. MEGA Engineering Consultant</p>
+        <small>&copy; 2025 All rights reserved.</small>
+      </div>
+
+      
+
+      
+
+      <address class="footer-contact">
+        <h4>Contact</h4>
+        <p>Batam &amp; Bintan, Indonesia</p>
+        <p><a href="mailto:nettymegawaty8@gmail.com">nettymegawaty8@gmail.com</a></p>
+        <p><a href="tel:+62">+62 85221310100 (WHATSAPP)-COO </a></p>
+        <p><a href="tel:+62">+62 81364758407 (DIRECT) -CEO  </a></p>
+      </address>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle with accessibility state
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('nav-menu');
+    toggle?.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      menu.classList.toggle('open');
+      document.body.classList.toggle('no-scroll');
+    });
+
+    // Add active state based on current path (basic enhancement)
+    const current = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.nav-link').forEach(a => {
+      const href = a.getAttribute('href');
+      if (href && href === current) a.classList.add('active');
+    });
+  </script>
+</body>
+</html>
